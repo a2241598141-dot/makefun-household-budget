@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget Planner</title>
+<meta name="description" content="Hearth &amp; Ledger is a simple offline household budget planner: track income and spending, set category budgets, and reach your savings goals.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">🏠 Hearth &amp; Ledger</a>
+  <nav aria-label="Main">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/budget" data-nav="budget">Budget</a>
+    <a href="#/goals" data-nav="goals">Goals</a>
+    <a href="#/reports" data-nav="reports">Reports</a>
+  </nav>
+  <span class="month-badge">November 2026</span>
+</header>
+<main id="app"></main>
+<footer>
+  <p>Hearth &amp; Ledger — a household budget planner that runs entirely offline. Your data stays in this browser.</p>
+  <p><button id="reset-data" type="button">Restore sample data</button></p>
+</footer>
+</body>
+</html>
